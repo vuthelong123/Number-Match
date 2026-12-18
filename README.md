@@ -14,7 +14,7 @@ Mình chọn dựng lại cơ chế của **Car Match** (đổi skin từ xe san
 **Lý do chọn:**
 - Luật chơi rõ ràng, chặt chẽ nhờ kết hợp 2 cơ chế: **mở đường thoát kẹt theo hướng mũi tên (Unblock)** và **khay chờ ghép 3 (Match-3)**.
 - Rất phù hợp để tổ chức **data-driven** (mỗi màn là một file JSON độc lập mô tả lưới, vật cản, vị trí, số và hướng di chuyển) nên dễ thêm màn mới mà không cần sửa code.
-- Không phụ thuộc đồ họa nặng, phù hợp quỹ thời gian 2 ngày để tập trung hoàn thiện đúng luật chơi, vật lý 2D, kiến trúc code sạch và bản build Web ổn định.
+- Không phụ thuộc đồ họa nặng, phù hợp quỹ thời gian 3 ngày để tập trung hoàn thiện đúng luật chơi, vật lý 2D, kiến trúc code sạch và bản build Web ổn định.
 
 ---
 
