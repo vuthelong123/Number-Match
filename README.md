@@ -61,7 +61,4 @@ Mình chọn dựng lại cơ chế của **Car Match** (đổi skin từ xe san
 
 ---
 
-### Cách thêm màn thứ 6 (không cần sửa code)
-Tạo file `Level_06.json` trong `Assets/Resources/Levels/` với `"levelNumber": 6` (tổng số lượng mỗi loại số chia hết cho 3, không trùng tọa độ và không chĩa thẳng vào vật cản). `LevelLoader` tự quét bằng `Resources.LoadAll<TextAsset>("Levels")` và sắp xếp theo `levelNumber`.
-
 📄 **Nhật ký sử dụng AI:** [AI_LOG.md](./AI_LOG.md)
