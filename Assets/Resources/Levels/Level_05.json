@@ -1,0 +1,36 @@
+{
+  "levelNumber": 5,
+  "levelName": "Gridlock Master",
+  "rows": 5,
+  "cols": 5,
+  "trayCapacity": 4,
+  "obstacles": [
+    { "x": 1, "y": 3 },
+    { "x": 3, "y": 3 },
+    { "x": 1, "y": 1 },
+    { "x": 3, "y": 1 }
+  ],
+  "blocks": [
+    { "x": 0, "y": 4, "number": 1, "direction": "Left" },
+    { "x": 1, "y": 4, "number": 2, "direction": "Left" },
+    { "x": 2, "y": 4, "number": 2, "direction": "Up" },
+    { "x": 3, "y": 4, "number": 1, "direction": "Right" },
+    { "x": 4, "y": 4, "number": 1, "direction": "Right" },
+    { "x": 0, "y": 3, "number": 3, "direction": "Up" },
+    { "x": 2, "y": 3, "number": 1, "direction": "Up" },
+    { "x": 4, "y": 3, "number": 2, "direction": "Up" },
+    { "x": 0, "y": 2, "number": 3, "direction": "Left" },
+    { "x": 1, "y": 2, "number": 1, "direction": "Left" },
+    { "x": 2, "y": 2, "number": 1, "direction": "Up" },
+    { "x": 3, "y": 2, "number": 3, "direction": "Right" },
+    { "x": 4, "y": 2, "number": 2, "direction": "Right" },
+    { "x": 0, "y": 1, "number": 1, "direction": "Down" },
+    { "x": 2, "y": 1, "number": 2, "direction": "Down" },
+    { "x": 4, "y": 1, "number": 1, "direction": "Down" },
+    { "x": 0, "y": 0, "number": 1, "direction": "Down" },
+    { "x": 1, "y": 0, "number": 3, "direction": "Left" },
+    { "x": 2, "y": 0, "number": 3, "direction": "Down" },
+    { "x": 3, "y": 0, "number": 2, "direction": "Right" },
+    { "x": 4, "y": 0, "number": 3, "direction": "Down" }
+  ]
+}

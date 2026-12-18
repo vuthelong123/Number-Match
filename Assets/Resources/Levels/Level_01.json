@@ -1,0 +1,19 @@
+{
+  "levelNumber": 1,
+  "levelName": "Warm Up",
+  "rows": 3,
+  "cols": 3,
+  "trayCapacity": 5,
+  "obstacles": [],
+  "blocks": [
+    { "x": 0, "y": 2, "number": 1, "direction": "Left" },
+    { "x": 1, "y": 2, "number": 2, "direction": "Up" },
+    { "x": 2, "y": 2, "number": 3, "direction": "Up" },
+    { "x": 0, "y": 1, "number": 2, "direction": "Left" },
+    { "x": 1, "y": 1, "number": 1, "direction": "Up" },
+    { "x": 2, "y": 1, "number": 1, "direction": "Right" },
+    { "x": 0, "y": 0, "number": 3, "direction": "Up" },
+    { "x": 1, "y": 0, "number": 3, "direction": "Down" },
+    { "x": 2, "y": 0, "number": 2, "direction": "Right" }
+  ]
+}

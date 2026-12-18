@@ -1,0 +1,27 @@
+{
+  "levelNumber": 3,
+  "levelName": "Fence Gate",
+  "rows": 4,
+  "cols": 4,
+  "trayCapacity": 5,
+  "obstacles": [
+    { "x": 1, "y": 2 }
+  ],
+  "blocks": [
+    { "x": 0, "y": 3, "number": 2, "direction": "Up" },
+    { "x": 1, "y": 3, "number": 1, "direction": "Up" },
+    { "x": 2, "y": 3, "number": 3, "direction": "Right" },
+    { "x": 3, "y": 3, "number": 1, "direction": "Up" },
+    { "x": 0, "y": 2, "number": 1, "direction": "Left" },
+    { "x": 2, "y": 2, "number": 2, "direction": "Up" },
+    { "x": 3, "y": 2, "number": 2, "direction": "Right" },
+    { "x": 0, "y": 1, "number": 3, "direction": "Up" },
+    { "x": 1, "y": 1, "number": 2, "direction": "Down" },
+    { "x": 2, "y": 1, "number": 1, "direction": "Right" },
+    { "x": 3, "y": 1, "number": 3, "direction": "Right" },
+    { "x": 0, "y": 0, "number": 1, "direction": "Down" },
+    { "x": 1, "y": 0, "number": 1, "direction": "Down" },
+    { "x": 2, "y": 0, "number": 2, "direction": "Down" },
+    { "x": 3, "y": 0, "number": 2, "direction": "Right" }
+  ]
+}
